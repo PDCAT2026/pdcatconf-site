@@ -96,6 +96,14 @@
   overflow-wrap: anywhere;
 }
 .chair-person { grid-column: 2; }
+.chair-affiliation { white-space: nowrap; }
+.overview-table .session-chairs, .overview-table .chair-person { display: block; }
+
+@media (min-width: 768px) {
+  .overview-table th, .overview-table td { padding-inline: .5rem; }
+  .overview-table thead th:nth-child(2) { width: 5.5rem; }
+  .overview-table td[data-label="Venue"] a { white-space: nowrap; }
+}
 
 .session { margin: 1.5rem 0 2rem; }
 .session > h3 { padding: .6rem .85rem; border-left: 4px solid var(--coral); background: var(--pale); line-height: 1.35; scroll-margin-top: inherit; }
