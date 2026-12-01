@@ -149,17 +149,11 @@
               <p>
                 At the data layer, internet videos and electromyography (EMG) signals are integrated to strike
                 a balance between precision and real-time performance.
-              </p>
-              <p>
                 At the perception layer, bionic event cameras combined with active spatial memory eliminate
                 the limitations of visual field.
-              </p>
-              <p>
                 At the cognition layer, NeuroVLA, an open-source brain-inspired Vision-Language-Action (VLA)
                 architecture, is deployed on physical robots with ultra-low power consumption and ultra-low
                 latency.
-              </p>
-              <p>
                 At the behavior layer, generative reinforcement learning enables millisecond-level multi-modal
                 reasoning.
               </p>
@@ -375,6 +369,39 @@
             <div class="speaker-section">
               <h2>Bio</h2>
               <p>Hong Shen is currently Professor of Information and Communications Technology at Central Queensland University, Australia. He is also a “China National Endowed Expert” at Sun Yat-sen University. He was Professor of Computer Science and Leader of the Faculty Research Group “Networks, Parallel and Distributed Systems” at the University of Adelaide, Australia, where he worked for 15 years, and Professor and Head of the Computer Networks Laboratory at the Japan Advanced Institute of Science and Technology (JAIST) for 5 years. With main research interests in parallel and distributed computing, network optimization, cybersecurity and machine learning, he has published more than 500 research papers, including over 200 papers in major international journals such as a variety of IEEE and ACM Transactions.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="speaker" id="yunquan-zhang" aria-labelledby="yunquan-zhang-name">
+          <aside class="speaker-card">
+            <img class="speaker-photo" src="img/keynote/YunquanZhang.jpg" alt="Prof. Yunquan Zhang" loading="lazy">
+            <div class="speaker-name" id="yunquan-zhang-name">Prof. Yunquan Zhang</div>
+            <div class="speaker-title">Professor of Computer Science</div>
+            <p class="speaker-affil">Institute of Computing Technology, Chinese Academy of Sciences</p>
+            <p class="speaker-affil">Beijing, China</p>
+          </aside>
+
+          <div class="speaker-content">
+            <div class="speaker-section">
+              <h2>Title</h2>
+              <h3>JiuDing: A High-performance, Portable and Scalable Common Algorithm Library for the Next-generation Supercomputing System of China</h3>
+            </div>
+
+            <div class="speaker-section">
+              <h2>Abstract</h2>
+              <p>Next-generation supercomputing systems in China, exemplified by the Sunway (SW26010-Pro), Tianhe (MT-3000), and Sugon (Hygon CPU + DCU) platforms, increasingly adopt heterogeneous architectures that combine general-purpose CPUs with domain-specific accelerators. This architectural diversity, together with extreme system scale spanning tens of millions of cores, exposes a critical gap: traditional high-performance common algorithm libraries, designed around foreign instruction sets and homogeneous designs, cannot fully exploit domestic supercomputers and often suffer from limited computational efficiency, inadequate scalability, and poor portability. As the bridge between supercomputing hardware and scientific applications such as material simulation, nuclear simulation, weather forecasting, fluid dynamics, and large-model training, the common algorithm library is central to realizing the true potential of these systems.</p>
+              <p>This presentation introduces JiuDing, a high-performance, scalable, and portable common algorithm library being developed for China’s next-generation supercomputers, guided by the goal of better, faster, and easier. JiuDing creates highly parallel, latency-tolerant algorithms that scale to tens of millions of cores, maximizes intra-node performance for heterogeneous CPU-plus-accelerator architectures, and exposes a unified, OneAPI-aligned programming interface for consistent and portable use. The library spans dense linear algebra, sparse iterative and direct solvers, parallel mixed-precision algorithms for AI training, and a large-scale pre-/post-processing toolbox for mesh generation and scientific data visualization.</p>
+              <p>Key techniques and representative results are presented across four components. For dense linear algebra, a unified fine-grained tiled GEMM with architecture-aware optimization, an auto-tuning framework for irregular GEMM (IrGEMM), and a communication-avoiding matrix-factorization method achieve 91.9%-93.3% of peak performance on three domestic processors and 91%-98% weak-scaling efficiency from hundreds of thousands to millions of cores. For sparse computation, software-hardware-aware sparse BLAS, a communication-reduced algebraic multigrid method (CRAMG), and a dependency-aware parallel direct solver deliver up to 34x speedups over original implementations and a 2.12x speedup over the official HPCG baseline. For AI training, memory optimization and a grouped global gradient-synchronization mechanism enable trillion-parameter-scale training on 4,096 DCUs at 62.2% parallel efficiency, while a multi-level PINN mixed-precision scheme reduces training time by up to 81% at a relative error as low as 1e-9. For pre-/post-processing, extreme-scale mesh generation supports billion-scale meshes at 30% parallel efficiency on 30,000 nodes, and a cache-friendly encoding method accelerates 10TB-scale data generation by 5.2x.</p>
+              <p>JiuDing collectively enables ten flagship applications to scale efficiently to 30-million cores across Tianhe, Sugon, and Sunway systems, advancing the state of common algorithm libraries toward better, faster, and easier scientific computing. We invite the community to join this effort.</p>
+              <p><strong>Keywords</strong> · Common algorithm library, heterogeneous supercomputer, high-performance computing, linear algebra, scalability, portability, next-generation supercomputing system.</p>
+            </div>
+
+            <div class="speaker-section">
+              <h2>Bio</h2>
+              <p>Yunquan Zhang is a professor and doctoral advisor at the High Performance Computing Research Center, Institute of Computing Technology, Chinese Academy of Sciences (CAS), in Beijing. He received his BS in computer science and engineering from the Beijing Institute of Technology in 1995 and his PhD in computer software and theory from the Institute of Software, CAS, in 2000. His research covers large-scale parallel applications and programming models, parallel numerical algorithms, and performance modeling and evaluation. He has published more than 200 papers in journals and conference proceedings.</p>
+              <p>A Fellow of the China Computer Federation (CCF) and a Senior Member of the IEEE, Zhang is a vice chair of the CCF Technical Committee on High Performance Computing and a member of the 14th National Committee of the Chinese People’s Political Consultative Conference. He founded and publishes China’s TOP100 high-performance computer list and the AIPerf500 list. He also founded the PAC, CCF CPC and ACM IPCC supercomputing competitions. In 2018, he proposed the concept of the computing power economy.</p>
+              <p>Zhang received the Excellence Award of the CAS President’s Scholarship in 2000. He received the second-class National Science and Technology Progress Award in 2000 and 2019. In 2017, CAS recognized his work with awards for outstanding scientific and technological achievement and for educational achievement. His work was nominated for the ACM Gordon Bell Prize in 2021 and was included on the inaugural global list of contributions to open-source systems in 2023.</p>
             </div>
           </div>
         </article>
